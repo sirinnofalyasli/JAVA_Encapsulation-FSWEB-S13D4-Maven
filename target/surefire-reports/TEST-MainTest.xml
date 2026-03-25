@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" name="MainTest" time="11.375" tests="10" errors="0" skipped="0" failures="4">
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" name="MainTest" time="1.024" tests="10" errors="0" skipped="0" failures="4">
   <properties>
     <property name="java.specification.version" value="26"/>
     <property name="sun.cpu.isalist" value="amd64"/>
@@ -15,7 +15,7 @@
     <property name="user.country" value="TR"/>
     <property name="sun.java.launcher" value="SUN_STANDARD"/>
     <property name="sun.boot.library.path" value="C:\Users\nofal\.jdks\openjdk-26\bin"/>
-    <property name="sun.java.command" value="C:\Users\nofal\AppData\Local\Temp\surefire11935946921992154890\surefirebooter4923671697845715967.jar C:\Users\nofal\AppData\Local\Temp\surefire11935946921992154890 2026-03-24T23-41-44_711-jvmRun1 surefire17225158442843133674tmp surefire_014371888320095358032tmp"/>
+    <property name="sun.java.command" value="C:\Users\nofal\AppData\Local\Temp\surefire6800637165516022089\surefirebooter18313229668805377734.jar C:\Users\nofal\AppData\Local\Temp\surefire6800637165516022089 2026-03-25T00-07-20_839-jvmRun1 surefire4696091352357213609tmp surefire_02244106066373283245tmp"/>
     <property name="jdk.debug" value="release"/>
     <property name="surefire.test.class.path" value="C:\Users\nofal\OneDrive\Masaüstü\WorkinTech GitHub Projeleri\Sprint13_4\FSWEB-S13D4-Maven\target\test-classes;C:\Users\nofal\OneDrive\Masaüstü\WorkinTech GitHub Projeleri\Sprint13_4\FSWEB-S13D4-Maven\target\classes;C:\Users\nofal\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.9.2\junit-jupiter-engine-5.9.2.jar;C:\Users\nofal\.m2\repository\org\junit\platform\junit-platform-engine\1.9.2\junit-platform-engine-1.9.2.jar;C:\Users\nofal\.m2\repository\org\opentest4j\opentest4j\1.2.0\opentest4j-1.2.0.jar;C:\Users\nofal\.m2\repository\org\junit\platform\junit-platform-commons\1.9.2\junit-platform-commons-1.9.2.jar;C:\Users\nofal\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.9.2\junit-jupiter-api-5.9.2.jar;C:\Users\nofal\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\nofal\.m2\repository\org\apache\httpcomponents\httpclient\4.5.14\httpclient-4.5.14.jar;C:\Users\nofal\.m2\repository\org\apache\httpcomponents\httpcore\4.4.16\httpcore-4.4.16.jar;C:\Users\nofal\.m2\repository\commons-logging\commons-logging\1.2\commons-logging-1.2.jar;C:\Users\nofal\.m2\repository\commons-codec\commons-codec\1.11\commons-codec-1.11.jar;C:\Users\nofal\.m2\repository\org\json\json\20240205\json-20240205.jar;C:\Users\nofal\.m2\repository\org\hamcrest\hamcrest\2.2\hamcrest-2.2.jar;"/>
     <property name="sun.cpu.endian" value="little"/>
@@ -31,7 +31,7 @@
     <property name="line.separator" value="&#10;"/>
     <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
     <property name="java.specification.name" value="Java Platform API Specification"/>
-    <property name="surefire.real.class.path" value="C:\Users\nofal\AppData\Local\Temp\surefire11935946921992154890\surefirebooter4923671697845715967.jar"/>
+    <property name="surefire.real.class.path" value="C:\Users\nofal\AppData\Local\Temp\surefire6800637165516022089\surefirebooter18313229668805377734.jar"/>
     <property name="user.script" value=""/>
     <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
     <property name="java.runtime.version" value="26+35-2893"/>
@@ -64,16 +64,16 @@
     <property name="maven.repo.local" value="C:\Users\nofal\.m2\repository"/>
     <property name="java.class.version" value="70.0"/>
   </properties>
-  <testcase name="testDistanceMethodWithPointParameter" classname="MainTest" time="0.018"/>
+  <testcase name="testDistanceMethodWithPointParameter" classname="MainTest" time="0.02"/>
   <testcase name="testDistanceMethodWithTwoParameter" classname="MainTest" time="0"/>
   <testcase name="testWeaponTypesAccessModifiers" classname="MainTest" time="0.003"/>
   <testcase name="testPlayerTypesAccessModifiers" classname="MainTest" time="0.006">
-    <failure message="expected: &lt;1&gt; but was: &lt;2&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: expected: <1> but was: <2>
+    <failure message="expected: &lt;18&gt; but was: &lt;2&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: expected: <18> but was: <2>
 	at MainTest.testPlayerTypesAccessModifiers(MainTest.java:68)
 ]]></failure>
   </testcase>
   <testcase name="testDistanceMethodWithoutParameter" classname="MainTest" time="0.001"/>
-  <testcase name="testPointTypes" classname="MainTest" time="0"/>
+  <testcase name="testPointTypes" classname="MainTest" time="0.001"/>
   <testcase name="testRestoreHealth" classname="MainTest" time="0.001">
     <failure message="expected: &lt;10&gt; but was: &lt;90&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: expected: <10> but was: <90>
 	at MainTest.testRestoreHealth(MainTest.java:107)
@@ -89,7 +89,7 @@
 John player has been knocked out of game
 ]]></system-out>
   </testcase>
-  <testcase name="testHealthPercentage" classname="MainTest" time="0">
+  <testcase name="testHealthPercentage" classname="MainTest" time="0.001">
     <failure message="expected: &lt;0&gt; but was: &lt;100&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: expected: <0> but was: <100>
 	at MainTest.testHealthPercentage(MainTest.java:87)
 ]]></failure>

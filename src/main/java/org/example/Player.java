@@ -1,13 +1,13 @@
 package org.example;
 
-
 public class Player {
-    public String name;
-    public int healthPercentage ;
-    public Weapon weapon;
+    private String name;
+    private int healthPercentage ;
+    private Weapon weapon;
 
     public Player(String name, int healthPercentage, Weapon weapon){
         this.name = name;
+        this.healthPercentage = healthPercentage;
         this.weapon = weapon;
 
         if(healthPercentage > 100){
@@ -21,7 +21,7 @@ public class Player {
     }
     public void loseHealth(int damage){
         this.healthPercentage -= damage;
-        if(healthPercentage < 0){
+        if(healthPercentage <= 0){
             this.healthPercentage = 0;
             System.out.println(name + " player has been knocked out of game");
         }

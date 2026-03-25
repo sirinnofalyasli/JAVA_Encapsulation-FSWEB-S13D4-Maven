@@ -1,9 +1,9 @@
 -------------------------------------------------------------------------------
 Test set: MainTest
 -------------------------------------------------------------------------------
-Tests run: 10, Failures: 4, Errors: 0, Skipped: 0, Time elapsed: 11.375 s <<< FAILURE! - in MainTest
+Tests run: 10, Failures: 4, Errors: 0, Skipped: 0, Time elapsed: 1.024 s <<< FAILURE! - in MainTest
 testPlayerTypesAccessModifiers  Time elapsed: 0.006 s  <<< FAILURE!
-org.opentest4j.AssertionFailedError: expected: <1> but was: <2>
+org.opentest4j.AssertionFailedError: expected: <18> but was: <2>
 	at MainTest.testPlayerTypesAccessModifiers(MainTest.java:68)
 
 testRestoreHealth  Time elapsed: 0.001 s  <<< FAILURE!
@@ -14,7 +14,7 @@ testLoseHealth  Time elapsed: 0.001 s  <<< FAILURE!
 org.opentest4j.AssertionFailedError: expected: <0> but was: <60>
 	at MainTest.testLoseHealth(MainTest.java:97)
 
-testHealthPercentage  Time elapsed: 0 s  <<< FAILURE!
+testHealthPercentage  Time elapsed: 0.001 s  <<< FAILURE!
 org.opentest4j.AssertionFailedError: expected: <0> but was: <100>
 	at MainTest.testHealthPercentage(MainTest.java:87)
 
